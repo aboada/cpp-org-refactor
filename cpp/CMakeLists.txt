@@ -10,5 +10,5 @@ install(TARGETS mole_C++ DESTINATION lib)
 
 
 
-# ${CMAKE_INSTALL_PREFIX}/lib for custom installation path. 
+# ${CMAKE_INSTALL_PREFIX}/lib for custom installation path.
 # ${CMAKE_BINARY_DIR}/install for cmake build directory installation

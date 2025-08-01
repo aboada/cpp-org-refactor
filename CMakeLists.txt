@@ -143,7 +143,7 @@ set(LINK_LIBS ${ARMADILLO_LIBRARIES}
               ${LAPACK_LIBRARY})
 
 # Add subdirectories
-add_subdirectory(src/cpp)
+add_subdirectory(cpp)
 add_subdirectory(tests/cpp)
 add_subdirectory(tests/matlab_octave)
 add_subdirectory(examples/cpp)
